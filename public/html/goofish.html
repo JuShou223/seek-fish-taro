@@ -1,0 +1,47 @@
+<html>
+
+<head>
+  <title>闲鱼授权结果</title>
+  <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+</head>
+
+
+<body>
+  <script src="https://res.wx.qq.com/open/js/jweixin-1.3.2.js"></script>
+  <script>
+    function isMiniProgram() {
+      const ua = window.navigator.userAgent.toLowerCase();
+      let result;
+      if (ua.match(/miniProgram/i) && ua.match(/miniProgram/i)?.[0] === 'miniprogram') {
+        result = true;
+      } else {
+        result = false;
+      }
+      return result;
+    }
+
+
+    // 获取code
+    const code = window.location.search.split('=')[1];
+    if (isMiniProgram()) {
+      // 小程序内 
+      wx.miniProgram.redirectTo({
+        // debug页面
+        url: '/pages/workspace/xianyu/bindResult/index?code=' + code
+      })
+    } else {
+      // RN场景
+      const data = {
+        data: code,
+        event: 'goofish_auth_result'
+      }
+
+      window.ReactNativeWebView.postMessage(JSON.stringify(data))
+    }
+
+
+  </script>
+</body>
+
+</html>

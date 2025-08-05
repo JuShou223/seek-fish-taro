@@ -1,0 +1,17 @@
+{
+  "miniprogramRoot": "./dist",
+  "projectname": "SeekFishTaro",
+  "description": "物鱼小程序",
+  "appid": "wxdd10e1a87fd8c906",
+  "setting": {
+    "urlCheck": false,
+    "es6": false,
+    "enhance": false,
+    "postcss": false,
+    "minified": true,
+    "bigPackageSizeSupport": true,
+    "compileHotReLoad": false,
+    "uglifyFileName": true
+  },
+  "compileType": "miniprogram"
+}

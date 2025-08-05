@@ -1,0 +1,13 @@
+@keyframes sfRotate {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.sf-body--loading {
+  animation: sfRotate 1350ms linear infinite;
+}

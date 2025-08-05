@@ -1,0 +1,51 @@
+$sf-modal-duration: 300ms;
+
+@mixin overlay {
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  background-color: rgba($color: #000, $alpha: 0.4);
+}
+
+.sf-modal {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  visibility: hidden;
+  transition: visibility $sf-modal-duration ease-in;
+  z-index: 810;
+
+  &__overlay,
+  &__container {
+    opacity: 0;
+    transition: opacity $sf-modal-duration ease-in;
+  }
+
+  &__overlay {
+    @include overlay;
+  }
+
+  &__container {
+    overflow: hidden;
+    z-index: 2;
+  }
+
+  &__action_left {
+    // border-radius: 0px, 0px, 0px, 4px;
+    border-right: 1px solid #f3f5f7;
+  }
+
+  &--active {
+    visibility: visible;
+
+    .sf-modal__overlay,
+    .sf-modal__container {
+      opacity: 1;
+    }
+  }
+}

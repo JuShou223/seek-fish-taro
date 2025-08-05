@@ -1,0 +1,61 @@
+@import './style/base.css';
+@import './style/platform.css';
+
+/* 自定义搜索输入框 placeholder 颜色 */
+.input-placeholder-custom::placeholder {
+  color: #e01616;
+}
+/* 兼容微信小程序、H5、RN等平台可根据需要扩展 */
+
+.theme-color {
+  color: #1E40AF;
+}
+
+.bg-yellow {
+  background-color: #ffff00;
+}
+
+.bg-common {
+  background-color: #f6f6f6;
+}
+
+.tap:active {
+  opacity: 0.7;
+}
+
+.tap-white:active {
+  background: #efefef;
+}
+
+.fish-shadow {
+  shadow-color: '#999999';
+  shadow-offset: {
+    width: 4px;
+    height: 4px;
+  }
+  shadow-opacity: 0.3;
+  shadow-radius: 3;
+  elevation: 4;
+  box-shadow: 0px 0px 10px 0px #dfdede4d;
+}
+
+.fish-text-shadow {
+  shadow-color: '#00000040';
+  shadow-offset: {
+    width: 4px;
+    height: 4px;
+  }
+  shadow-opacity: 0.3;
+  shadow-radius: 3;
+  elevation: 4;
+
+  text-shadow: 0px 3px 4px #00000040;
+}
+
+.z--1 {
+  z-index: -1;
+}
+
+.divider-top-F6 {
+  border-top: 1px solid #f6f6f6;
+}

@@ -1,0 +1,13 @@
+diff --git a/lib/visitors/usage.js b/lib/visitors/usage.js
+index 77def9f8b8636be5a079df976615dc39ebadf239..953746f5ff43116fa84b5ab000202698a219c290 100644
+--- a/lib/visitors/usage.js
++++ b/lib/visitors/usage.js
+@@ -10,7 +10,7 @@ function isRemoved(path) {
+     var _path$parentPath$node;
+     if (!((_path$parentPath$node = path.parentPath.node) != null && (_path$parentPath$node = _path$parentPath$node[path.listKey]) != null && _path$parentPath$node.includes(path.node))) return true;
+   } else {
+-    if (path.parentPath.node[path.key] !== path.node) return true;
++    if (path.parentPath.node?.[path.key] !== path.node) return true;
+   }
+   return isRemoved(path.parentPath);
+ }

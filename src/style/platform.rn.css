@@ -1,0 +1,18 @@
+/* 这里写平台之间有区别的class RN平台*/
+
+.border-b-1px {
+  /* prettier-ignore */
+  border: 0 solid #f5f5f5;
+  border-bottom-width: 1px;
+}
+
+.border-t-1px {
+  /* prettier-ignore */
+  border: 0 solid #f5f5f5;
+  border-top-width: 1px;
+}
+
+.border-l-1px {
+  border: 0 solid #f5f5f5;
+  border-left-width: 1px;
+}

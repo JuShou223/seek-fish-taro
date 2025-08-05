@@ -1,0 +1,7 @@
+[auth]
+token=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
+
+[defaults]
+url=https://sentry.wuyushepin.com/
+org=sentry
+project=seek-fish-taro

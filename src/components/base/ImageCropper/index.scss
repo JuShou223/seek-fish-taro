@@ -1,0 +1,164 @@
+/* 图片裁剪组件样式 */
+.image-cropper {
+  background: rgba(14, 13, 13, .8);
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1;
+
+  /* 主容器 */
+  .main {
+    position: absolute;
+    width: 100vw;
+    height: calc(100vh - 120px);
+    overflow: hidden;
+  }
+
+  /* 内容区域 */
+  .content {
+    z-index: 9;
+    position: absolute;
+    width: 100vw;
+    height: calc(100vh - 120px);
+    display: flex;
+    flex-direction: column;
+    pointer-events: none;
+  }
+
+  /* 背景遮罩-深色 */
+  .bg_black {
+    background: rgba(0, 0, 0, 0.8) !important;
+  }
+
+  /* 背景遮罩-浅色 */
+  .bg_gray {
+    background: rgba(0, 0, 0, 0.45);
+    transition-duration: .35s;
+  }
+
+  /* 顶部区域 */
+  .content > .content_top {
+    pointer-events: none;
+  }
+
+  /* 中间区域 */
+  .content > .content_middle {
+    display: flex;
+    height: 200px;
+    width: 100%;
+  }
+
+  /* 裁剪框 */
+  .content_middle_middle {
+    width: 200px;
+    box-sizing: border-box;
+    position: relative;
+    transition-duration: .3s;
+  }
+
+  /* 右侧区域 */
+  .content_middle_right {
+    flex: auto;
+  }
+
+  /* 底部区�� */
+  .content > .content_bottom {
+    flex: auto;
+  }
+
+  /* 图片 */
+  .img {
+    z-index: 2;
+    top: 0;
+    left: 0;
+    position: absolute;
+    border: none;
+    width: 100%;
+    backface-visibility: hidden;
+    transform-origin: center;
+  }
+
+  /* 裁剪用canvas */
+  .image-cropper-canvas {
+    position: fixed;
+    background: white;
+    width: 150px;
+    height: 150px;
+    z-index: 10;
+    top: -200%;
+    pointer-events: none;
+  }
+
+  /* 裁剪框边框 */
+  .border {
+    background: white;
+    pointer-events: auto;
+    position: absolute;
+  }
+
+  /* 边框-左上 */
+  .border-top-left {
+    left: -2.5px;
+    top: -2.5px;
+    height: 2.5px;
+    width: 33rpx;
+  }
+
+  /* 边框-右上 */
+  .border-top-right {
+    right: -2.5px;
+    top: -2.5px;
+    height: 2.5px;
+    width: 33rpx;
+  }
+
+  /* 边框-右上竖线 */
+  .border-right-top {
+    top: -1px;
+    width: 2.5px;
+    height: 30rpx;
+    right: -2.5px;
+  }
+
+  /* 边框-右下竖线 */
+  .border-right-bottom {
+    width: 2.5px;
+    height: 30rpx;
+    right: -2.5px;
+    bottom: -1px;
+  }
+
+  /* 边框-左下 */
+  .border-bottom-left {
+    height: 2.5px;
+    width: 33rpx;
+    bottom: -2.5px;
+    left: -2.5px;
+  }
+
+  /* 边框-右下 */
+  .border-bottom-right {
+    height: 2.5px;
+    width: 33rpx;
+    bottom: -2.5px;
+    right: -2.5px;
+  }
+
+  /* 边框-左上竖线 */
+  .border-left-top {
+    top: -1px;
+    width: 2.5px;
+    height: 30rpx;
+    left: -2.5px;
+  }
+
+  /* 边框-左下竖线 */
+  .border-left-bottom {
+    width: 2.5px;
+    height: 30rpx;
+    left: -2.5px;
+    bottom: -1px;
+  }
+} 
